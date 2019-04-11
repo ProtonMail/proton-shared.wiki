@@ -2,6 +2,8 @@ We call "Model" an entity (Object or Array) continuously synchronized with the A
 
 ### Existing models
 
+All models are listed [here](https://github.com/ProtonMail/proton-shared/tree/master/lib/models).
+
 * Addresses `useAddresses`
 * ContactEmails `useContactEmails`
 * Domains `useDomains`
@@ -36,8 +38,6 @@ export default MyComponent;
 ```
 
 ### How to add a new model?
-
-All models are listed [here](https://github.com/ProtonMail/proton-shared/tree/master/lib/models).
 
 [Example with Filters model](https://github.com/ProtonMail/proton-shared/pull/9/files)
 
