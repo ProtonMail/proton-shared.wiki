@@ -12,7 +12,10 @@ You can install a small layer of GNU/Linux inside your Windows, enough to work w
 
 1. Open the page [Install guide WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
 2. Open PowerShell (_Menu > PowerShell > Right click + Run as administrator_)
-3. Run `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+3. Run
+```sh
+Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+```
 4. Reboot when it asks you to reboot
 
 ![images/wsl/install-1.png](images/wsl/install-1.png)
@@ -25,7 +28,7 @@ Why? Because it's the most common one, it's simple and there is tons of people a
 
 1. Open Microsoft Store
 2. Search Run linux on windows
-3. select *ubuntu*
+3. select **ubuntu**
 
 ![images/wsl/install-2-OS.png](images/wsl/install-2-OS.png)
 
@@ -34,7 +37,7 @@ Why? Because it's the most common one, it's simple and there is tons of people a
 ![images/wsl/install-2-progress.png](images/wsl/install-2-progress.png)
 ![images/wsl/install-2-done.png](images/wsl/install-2-done.png)
 
-5. When it's done, click *[Launch]*
+5. When it's done, click **[Launch]**
 
 ![images/wsl/install-3.png](images/wsl/install-3.png)
 
@@ -53,11 +56,63 @@ You can see this message during the upgrade, don't panic ! 🐬
 
 ![images/wsl/question-upgrade.png](images/wsl/question-upgrade.png)
 
-Answer *[Yes]* (_Select it via arrow keys + press Enter_)
+Answer **[Yes]** (_Select it via arrow keys + press Enter_)
 
-🍾🍾🍾 *It's done*
+🍾🍾🍾 **It's done**
 Let's install Node.JS now.
 
 ## Install Node.JS
 
-1. Upg
+We're going to install Node.JS via [NVM](https://github.com/nvm-sh/nvm) _Node Version Manager - POSIX-compliant bash script to manage multiple active node.js versions_
+
+Because it's the most simple solution available if you want to install Node.JS and upgrade it or tests your app with diff versions of Node.JS
+
+1. Install nvm (_Ensure this command is ok, look at [the readme](https://github.com/nvm-sh/nvm#install--update-script)_)
+
+```sh
+$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+```
+
+![images/wsl/install-nvm.png](images/wsl/install-nvm.png)
+
+2. Run this command (_or you can close and re-open the terminal_)
+
+```sh
+$ source .bashrc
+```
+> It's to refresh the shell, so we can use nvm else you will have an error
+
+![images/wsl/install-nvm-error.png](images/wsl/install-nvm-error.png)
+
+
+3. Run
+```sh
+$ nvm install --lts
+```
+
+![images/wsl/install-nvm-ok.png](images/wsl/install-nvm-ok.png)
+
+
+It's going to auto install **Node.JS LTS** and **NPM**.
+Why do we install the LTS? Because it's the LTS so you know it will work with this version of Node.JS.
+Sometimes the latest version of Node.JS creates an issue, ex with the v13 it was impossible to build our apps, because of an issue with a dependency.
+
+ _That's why we recommend the LTS._
+
+ Voilà it's done (⌐■_■)
+
+
+## Q/A
+
+When you will run `$ npm start` with a project you may see this alert:
+
+![images/wsl/alert-run-node.png](images/wsl/alert-run-node.png)
+
+it's not an issue, click **[Allow access]**
+
+
+## Tips
+
+Pin the terminal, you will use it often ;)
+
+![images/wsl/pin.png](images/wsl/pin.png)
