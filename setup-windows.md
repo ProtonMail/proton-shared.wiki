@@ -116,3 +116,6 @@ it's not an issue, click **[Allow access]**
 Pin the terminal, you will use it often ;)
 
 ![images/wsl/pin.png](images/wsl/pin.png)
+
+
+If you use VS Code [Visual Studio Code Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
