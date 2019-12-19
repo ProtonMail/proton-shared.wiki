@@ -1,0 +1,63 @@
+In order to be able to run our projects on Windows, to dev or test, you will need:
+
+- bash
+- git
+- Node.js
+- etc.
+
+These software are very common but not on Windows. Thanks to Microsoft a simple and very efficient solution exist [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
+You can install a small layer of GNU/Linux inside your Windows, enough to work without any issues.
+
+## Install WSL
+
+1. Open the page [Install guide WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
+2. Open PowerShell (_Menu > PowerShell > Right click + Run as administrator_)
+3. Run `Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux`
+4. Reboot when it asks you to reboot
+
+![images/wsl/install-1.png](images/wsl/install-1.png)
+
+## Install a distribution GNU/Linux - Ubuntu
+
+Once WSL is installed, you will need an OS inside. We will install *Ubuntu*.
+
+Why? Because it's the most common one, it's simple and there is tons of people able to help, and tons of pages with answers inside Google. Bref, it's easy to find documentation and solutions to any issue.
+
+1. Open Microsoft Store
+2. Search Run linux on windows
+3. select *ubuntu*
+
+![images/wsl/install-2-OS.png](images/wsl/install-2-OS.png)
+
+4. Click run (_no need to signup it's going to download and install it_)
+
+![images/wsl/install-2-progress.png](images/wsl/install-2-progress.png)
+![images/wsl/install-2-done.png](images/wsl/install-2-done.png)
+
+5. When it's done, click *[Launch]*
+
+![images/wsl/install-3.png](images/wsl/install-3.png)
+
+6. Fill the username + password (_no need to be the same as windows login + passoword it can be toto/123_).
+
+![images/wsl/install-4.png](images/wsl/install-4.png)
+
+7. Upgrade the system
+
+```sh
+$ sudo apt-get update && sudo apt-get upgrade
+```
+### Q/A the upgrade
+
+You can see this message during the upgrade, don't panic ! 🐬
+
+![images/wsl/question-upgrade.png](images/wsl/question-upgrade.png)
+
+Answer *[Yes]* (_Select it via arrow keys + press Enter_)
+
+🍾🍾🍾 *It's done*
+Let's install Node.JS now.
+
+## Install Node.JS
+
+1. Upg
