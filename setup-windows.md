@@ -94,13 +94,28 @@ $ nvm install --lts
 
 
 It's going to auto install **Node.JS LTS** and **NPM**.
-Why do we install the LTS? Because it's the LTS so you know it will work with this version of Node.JS.
+Why do we install the LTS? Because it's the LTS so you know it will work with this version of Node.JS.<br>
 Sometimes the latest version of Node.JS creates an issue, ex with the v13 it was impossible to build our apps, because of an issue with a dependency.
 
  _That's why we recommend the LTS._
 
- Voilà it's done (⌐■_■)
+Voilà it's done (⌐■_■)
 
+
+## Create your ssh key
+
+Open the WSL Terminal and run:
+
+```sh
+ssh-keygen -t ed25519 -C "<your email>"
+```
+
+![images/wsl/ssh.png](images/wsl/ssh.png)
+
+> Why **ed25519**? -> read [How To Generate ed25519 SSH Key](https://www.unixtutorial.org/how-to-generate-ed25519-ssh-key)
+tl;dr _It's faster and more secure_
+
+[Voilà](https://www.youtube.com/watch?v=K9cFwyyYH3Y&feature=youtu.be&t=4)
 
 ## Q/A
 
