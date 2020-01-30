@@ -10,15 +10,22 @@ You can install a small layer of GNU/Linux inside your Windows, enough to work w
 
 ## Install WSL
 
-1. Open the page [Install guide WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10)
-2. Open PowerShell (_Menu > PowerShell > Right click + Run as administrator_)
-3. Run
-```sh
-Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
-```
-4. Reboot when it asks you to reboot
+Before installing Ubuntu on Windows or before the first run, you need to install WSL, Windows Subsystem for Linux.
+All needed informations are available at [Install guide WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10).
 
-![images/wsl/install-1.png](images/wsl/install-1.png)
+1. Open PowerShell as administrator (_Menu > PowerShell > Right click + Run as administrator_)
+2. Run
+```sh
+$ Enable-WindowsOptionalFeature -Online -FeatureName Microsoft-Windows-Subsystem-Linux
+```
+3. Reboot when it asks you to reboot
+
+__OR__
+
+1. Visit in settings "Programs and Features > Turn Windows features on or off"
+2. Select "Windows Subsystem for Linux"
+3. Click Ok
+4. Reboot
 
 ## Install a distribution GNU/Linux - Ubuntu
 
@@ -128,9 +135,18 @@ it's not an issue, click **[Allow access]**
 
 ## Tips
 
+### Pin it
+
 Pin the terminal, you will use it often ;)
 
 ![images/wsl/pin.png](images/wsl/pin.png)
 
+### Windows Terminal
 
-If you use VS Code [Visual Studio Code Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
+If your system is running 18362.0 version or above, you can check Windows Terminal.
+
+![images/wsl/windows-terminal-preview.png](images/wsl/windows-terminal-preview.png)
+
+### VS Code integration
+
+If you use VS Code, here is an extention to open a folder inside WSL: [Visual Studio Code Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
