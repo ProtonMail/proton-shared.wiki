@@ -143,7 +143,12 @@ Pin the terminal, you will use it often ;)
 
 ### Windows Terminal
 
-If your system is running 18362.0 version or above, you can check Windows Terminal.
+If your system is running Windows 10 18362.0 version or above, you can check Windows Terminal.
+
+Windows Terminal is new terminal application that enable you to open each command-line tool and shell available on your computer — Command Prompt, PowerShell, Bash with WSL, etc. — inside multiple tabs.
+Other features: full unicode support, GPU-accelerated text rendering, full customizability, Split panes.
+
+Available on Microsoft Store: [Windows Terminal (Preview)](https://www.microsoft.com/store/productId/9N0DX20HK701)
 
 ![images/wsl/windows-terminal-preview.png](images/wsl/windows-terminal-preview.png)
 
