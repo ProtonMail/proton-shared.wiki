@@ -155,3 +155,10 @@ Available on Microsoft Store: [Windows Terminal (Preview)](https://www.microsoft
 ### VS Code integration
 
 If you use VS Code, here is an extention to open a folder inside WSL: [Visual Studio Code Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
+
+### Navigate to Windows directory using WSL
+```sh
+cd "$(wslpath "C:\Your\Windows\Directory")"
+``` 
+
+[via](https://dev.to/aleksandrhovhannisyan/comment/lha3)
