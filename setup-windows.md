@@ -125,6 +125,7 @@ tl;dr _It's faster and more secure_
 [Voilà](https://www.youtube.com/watch?v=K9cFwyyYH3Y&feature=youtu.be&t=4)
 
 ## Q/A
+### Firewall alert on npm start
 
 When you will run `$ npm start` with a project you may see this alert:
 
@@ -132,6 +133,17 @@ When you will run `$ npm start` with a project you may see this alert:
 
 it's not an issue, click **[Allow access]**
 
+### Error npm install: Npm ERR! Error: EACCES: permission denied, rename
+
+> I have been getting npm ERR! Error: EACCES: permission denied, rename errors when doing npm install on a project using Windows Subsystem for Linux (WSL) with Visual Studio Code (VS Code) open on the project.
+
+> I am running the extension Remote - WSL.
+
+> If I close VS Code and retry the install, then I get no errors.
+
+> [The following comment on an open Issue on WSL appears to describe my issue](https://github.com/Microsoft/WSL/issues/14#issuecomment-527481479)
+
+[via](https://forum.openzeppelin.com/t/npm-err-error-eacces-permission-denied-rename-wsl-with-vs-code-open/1549)
 
 ## Tips
 
