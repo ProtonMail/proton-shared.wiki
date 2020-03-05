@@ -145,6 +145,11 @@ it's not an issue, click **[Allow access]**
 
 [via](https://forum.openzeppelin.com/t/npm-err-error-eacces-permission-denied-rename-wsl-with-vs-code-open/1549)
 
+### Every reportories owned by `root`
+
+After installing WSL and Ubuntu, you may encounter issues due to weird 'root' user ownership for everything.
+Restarting your computer should solve this.
+
 ## Tips
 
 ### Pin it
