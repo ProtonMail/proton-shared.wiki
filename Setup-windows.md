@@ -179,3 +179,11 @@ cd "$(wslpath "C:\Your\Windows\Directory")"
 ``` 
 
 [via](https://dev.to/aleksandrhovhannisyan/comment/lha3)
+
+### Module NPM 
+
+:warning: don't use a terminal which is not WSL, but imho it's interesting to know about this module even if we don't need it.
+
+> On Windows? Want to compile native Node modules? Install the build tools with this one-liner. Start PowerShell as Administrator and run: [windows-build-tools](https://www.npmjs.com/package/windows-build-tools)
+
+`$ npm install --global --production windows-build-tools`
