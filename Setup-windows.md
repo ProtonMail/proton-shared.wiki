@@ -77,7 +77,7 @@ Because it's the most simple solution available if you want to install Node.JS a
 1. Install nvm (_Ensure this command is ok, look at [the readme](https://github.com/nvm-sh/nvm#install--update-script)_)
 
 ```sh
-$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.2/install.sh | bash
+$ curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.37.2/install.sh | bash
 ```
 
 ![images/wsl/install-nvm.png](images/wsl/install-nvm.png)
