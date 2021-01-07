@@ -169,6 +169,35 @@ Available on Microsoft Store: [Windows Terminal (Preview)](https://www.microsoft
 
 ![images/wsl/windows-terminal-preview.png](images/wsl/windows-terminal-preview.png)
 
+### WSL 1 and 2
+
+Please check this [comparison page](https://docs.microsoft.com/en-us/windows/wsl/compare-versions).
+
+If you want to update from WSL 1 to 2, open Powershell with admin rights and type: 
+
+```
+wsl --list --verbose
+```
+
+![List of WSL installed](https://www.tech2tech.fr/wp-content/uploads/2020/05/wsl-list.png)
+
+- Enable virtual Machine feature by typing `Enable-WindowsOptionalFeature -Online -FeatureName VirtualMachinePlatform`
+- then set up your distrib to WSL 2 `wsl --set-version <distrib name> <WSL version>`, ex. `wsl --set-version Ubuntu 2`
+
+If you get a message: `WSL needs an update of its kernel`, download the Linux Kernel update package https://wslstorestorage.blob.core.windows.net/wslblob/wsl_update_x64.msi and install it. Then start again the conversion.
+
+To set it up by default for all distribs, type `wsl --set-version 2`, and check again with `wsl --list --verbose`. 
+
+![It works!](https://www.nicolas-hoffmann.net/bordel/wsl2.png)
+🎉 
+
+Full doc here: https://docs.microsoft.com/en-us/windows/wsl/install-win10
+
+With WSL 2, you can browse your linux files in Explorer, open `\\wsl$`. You may pin it to get direct access to it. To take advantage of WSL 2, better put your files on Linux system.
+
+![Explorer... linux?!](https://www.nicolas-hoffmann.net/bordel/wsl2_explo.png)
+
+
 ### VS Code integration
 
 If you use VS Code, here is an extention to open a folder inside WSL: [Visual Studio Code Remote Development Extension Pack](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.vscode-remote-extensionpack)
